@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  /* SINT JORISPLEIN — editorial city-guide palette
+     Inspired by Amersfoort's historic centre + magazines like Cereal & Kinfolk.
+     Warm earth + deep stone + cream. Serif italic accents. */
+
+  --color-cream: #faf6ee;
+  --color-cream-warm: #f0e8d6;
+  --color-paper: #ffffff;
+  --color-bone: #e8dec8;
+
+  --color-ink: #1a160f;
+  --color-ink-soft: #4a3f2f;
+  --color-ink-mute: #847866;
+  --color-line: #e0d5bc;
+
+  /* Signature: warm earth / clay (St-Joris flag red softened) */
+  --color-clay: #b85d3a;
+  --color-clay-deep: #8c4226;
+  --color-clay-glow: #d68565;
+  --color-clay-soft: #f3dccd;
+
+  /* Accent: forest green for city/heritage cues */
+  --color-moss: #4a5a3a;
+  --color-moss-deep: #2f3d24;
+
+  /* Page-glow */
+  --color-glow-1: #f3dccd;
+  --color-glow-2: #ecd2b8;
+
+  --font-display: var(--font-display-family);
+  --font-serif: var(--font-serif-family);
+  --font-sans: var(--font-sans-family);
+  --font-mono: var(--font-mono-family);
+
+  --tracking-display: -0.02em;
+  --tracking-caps: 0.18em;
+}
+
+html {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-clay);
+  color: var(--color-cream);
+}
+
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+
+@utility display {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: var(--tracking-display);
+  line-height: 0.98;
+}
+@utility display-bold {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: var(--tracking-display);
+  line-height: 0.96;
+}
+@utility display-italic {
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: var(--tracking-display);
+  line-height: 0.98;
+}
+@utility sans-bold {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+@utility mono {
+  font-family: var(--font-mono), "Courier New", monospace;
+  font-feature-settings: "tnum";
+}
+@utility caps {
+  font-family: var(--font-sans), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+@utility caps-sm {
+  font-family: var(--font-sans), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.62rem;
+  font-weight: 500;
+}
+
+/* Hero glow gradient — warm sunset-on-cream */
+@utility hero-glow {
+  background:
+    radial-gradient(ellipse 70% 50% at 30% 20%, var(--color-glow-1) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 60% at 80% 80%, var(--color-glow-2) 0%, transparent 60%),
+    var(--color-cream);
+}
+
+/* Marquee */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@utility marquee {
+  animation: marquee 60s linear infinite;
+}

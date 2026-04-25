@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="nl-NL" class="html_stretched responsive av-preloader-disabled  html_header_top html_logo_left html_main_nav_header html_menu_right html_slim html_header_sticky html_header_shrinking_disabled html_header_topbar_active html_mobile_menu_tablet html_header_searchicon html_content_align_center html_header_unstick_top html_header_stretch html_minimal_header html_elegant-blog html_av-submenu-hidden html_av-submenu-display-click html_av-overlay-side html_av-overlay-side-classic html_av-submenu-noclone av-cookies-no-cookie-consent av-no-preview av-default-lightbox html_text_menu_active av-mobile-menu-switch-default">
+<head>
+<meta charset="UTF-8" />
+
+
+<!-- mobile setting -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Scripts/CSS and wp_head hook -->
+<meta name='robots' content='noindex, follow' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v27.4 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Pagina niet gevonden - Sint Jorisplein Amersfoort</title>
+	<meta property="og:locale" content="nl_NL" />
+	<meta property="og:title" content="Pagina niet gevonden - Sint Jorisplein Amersfoort" />
+	<meta property="og:site_name" content="Sint Jorisplein Amersfoort" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebSite","@id":"https:\/\/sint-jorisplein.nl\/#website","url":"https:\/\/sint-jorisplein.nl\/","name":"Sint Jorisplein Amersfoort","description":"Winkelplein Jorisplein","publisher":{"@id":"https:\/\/sint-jorisplein.nl\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/sint-jorisplein.nl\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"nl-NL"},{"@type":"Organization","@id":"https:\/\/sint-jorisplein.nl\/#organization","name":"Sint Jorisplein Amersfoort","url":"https:\/\/sint-jorisplein.nl\/","logo":{"@type":"ImageObject","inLanguage":"nl-NL","@id":"https:\/\/sint-jorisplein.nl\/#\/schema\/logo\/image\/","url":"https:\/\/sint-jorisplein.nl\/wp-content\/uploads\/2020\/12\/SJP_Logo_2020_BeYourself_menu.svg","contentUrl":"https:\/\/sint-jorisplein.nl\/wp-content\/uploads\/2020\/12\/SJP_Logo_2020_BeYourself_menu.svg","width":460,"height":140,"caption":"Sint Jorisplein Amersfoort"},"image":{"@id":"https:\/\/sint-jorisplein.nl\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/sintjorisplein\/","https:\/\/www.instagram.com\/sintjorispleinamersfoort\/"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel="alternate" type="application/rss+xml" title="Sint Jorisplein Amersfoort &raquo; feed" href="https://sint-jorisplein.nl/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Sint Jorisplein Amersfoort &raquo; reacties feed" href="https://sint-jorisplein.nl/comments/feed/" />
+
+<!-- google webfont font replacement -->
+
+			<script type='text/javascript'>
+
+				(function() {
+
+					/*	check if webfonts are disabled by user setting via cookie - or user must opt in.	*/
+					var html = document.getElementsByTagName('html')[0];
+					var cookie_check = html.className.indexOf('av-cookies-needs-opt-in') >= 0 || html.className.indexOf('av-cookies-can-opt-out') >= 0;
+					var allow_continue = true;
+					var silent_accept_cookie = html.className.indexOf('av-cookies-user-silent-accept') >= 0;
+
+					if( cookie_check && ! silent_accept_cookie )
+					{
+						if( ! document.cookie.match(/aviaCookieConsent/) || html.className.indexOf('av-cookies-session-refused') >= 0 )
+						{
+							allow_continue = false;
+						}
+						else
+						{
+							if( ! document.cookie.match(/aviaPrivacyRefuseCookiesHideBar/) )
+							{
+								allow_continue = false;
+							}
+							else if( ! document.cookie.match(/aviaPrivacyEssentialCookiesEnabled/) )
+							{
+								allow_continue = false;
+							}
+							else if( document.cookie.match(/aviaPrivacyGoogleWebfontsDisabled/) )
+							{
+								allow_continue = false;
+							}
+						}
+					}
+
+					if( allow_continue )
+					{
+						var f = document.createElement('link');
+
+						f.type 	= 'text/css';
+						f.rel 	= 'stylesheet';
+						f.href 	= '//fonts.googleapis.com/css?family=Cabin%7CLato:300,400,700&display=auto';
+						f.id 	= 'avia-google-webfont';
+
+						document.getElementsByTagName('head')[0].appendChild(f);
+					}
+				})();
+
+			</script>
+			<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/sint-jorisplein.nl\/wp-includes\/js\/wp-emoji-release.min.js?ver=c60b419f1db7840e4bd90df8ca9283bb"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<link rel='stylesheet' id='avia-grid-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/css/grid.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-base-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/css/base.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-layout-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/css/layout.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-audioplayer-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/audio-player/audio-player.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-blog-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/blog/blog.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-postslider-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/postslider/postslider.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-button-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/buttons/buttons.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-buttonrow-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/buttonrow/buttonrow.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-button-fullwidth-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/buttons_fullwidth/buttons_fullwidth.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-catalogue-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/catalogue/catalogue.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-comments-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/comments/comments.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-contact-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/contact/contact.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow/slideshow.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-contentpartner-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/contentslider/contentslider.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-countdown-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/countdown/countdown.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-gallery-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/gallery/gallery.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-gallery-hor-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/gallery_horizontal/gallery_horizontal.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-maps-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/google_maps/google_maps.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-gridrow-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/grid_row/grid_row.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-heading-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/heading/heading.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-rotator-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/headline_rotator/headline_rotator.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-hr-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/hr/hr.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-icon-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/icon/icon.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-icon-circles-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/icon_circles/icon_circles.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-iconbox-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/iconbox/iconbox.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-icongrid-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/icongrid/icongrid.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-iconlist-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/iconlist/iconlist.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-image-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/image/image.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-hotspot-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/image_hotspots/image_hotspots.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-magazine-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/magazine/magazine.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-masonry-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/masonry_entries/masonry_entries.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-siteloader-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/css/avia-snippet-site-preloader.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-menu-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/menu/menu.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-notification-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/notification/notification.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-numbers-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/numbers/numbers.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-portfolio-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/portfolio/portfolio.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-post-metadata-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/post_metadata/post_metadata.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-progress-bar-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/progressbar/progressbar.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-promobox-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/promobox/promobox.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-sc-search-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/search/search.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-accordion-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_accordion/slideshow_accordion.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-feature-image-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_feature_image/slideshow_feature_image.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-fullsize-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_fullsize/slideshow_fullsize.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-fullscreen-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_fullscreen/slideshow_fullscreen.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-ls-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_layerslider/slideshow_layerslider.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-social-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/social_share/social_share.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-tabsection-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/tab_section/tab_section.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-table-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/table/table.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-tabs-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/tabs/tabs.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-team-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/team/team.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-testimonials-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/testimonials/testimonials.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-timeline-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/timeline/timeline.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-toggles-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/toggles/toggles.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-video-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/video/video.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='sbi_styles-css' href='https://sint-jorisplein.nl/wp-content/plugins/instagram-feed/css/sbi-styles.min.css?ver=6.10.1' type='text/css' media='all' />
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://sint-jorisplein.nl/wp-includes/css/dist/block-library/style.min.css?ver=c60b419f1db7840e4bd90df8ca9283bb' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--metallic-red: #b02b2c;--wp--preset--color--maximum-yellow-red: #edae44;--wp--preset--color--yellow-sun: #eeee22;--wp--preset--color--palm-leaf: #83a846;--wp--preset--color--aero: #7bb0e7;--wp--preset--color--old-lavender: #745f7e;--wp--preset--color--steel-teal: #5f8789;--wp--preset--color--raspberry-pink: #d65799;--wp--preset--color--medium-turquoise: #4ecac2;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 1rem;--wp--preset--font-size--medium: 1.125rem;--wp--preset--font-size--large: 1.75rem;--wp--preset--font-size--x-large: clamp(1.75rem, 3vw, 2.25rem);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1130px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: underline;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-metallic-red-color{color: var(--wp--preset--color--metallic-red) !important;}.has-maximum-yellow-red-color{color: var(--wp--preset--color--maximum-yellow-red) !important;}.has-yellow-sun-color{color: var(--wp--preset--color--yellow-sun) !important;}.has-palm-leaf-color{color: var(--wp--preset--color--palm-leaf) !important;}.has-aero-color{color: var(--wp--preset--color--aero) !important;}.has-old-lavender-color{color: var(--wp--preset--color--old-lavender) !important;}.has-steel-teal-color{color: var(--wp--preset--color--steel-teal) !important;}.has-raspberry-pink-color{color: var(--wp--preset--color--raspberry-pink) !important;}.has-medium-turquoise-color{color: var(--wp--preset--color--medium-turquoise) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-metallic-red-background-color{background-color: var(--wp--preset--color--metallic-red) !important;}.has-maximum-yellow-red-background-color{background-color: var(--wp--preset--color--maximum-yellow-red) !important;}.has-yellow-sun-background-color{background-color: var(--wp--preset--color--yellow-sun) !important;}.has-palm-leaf-background-color{background-color: var(--wp--preset--color--palm-leaf) !important;}.has-aero-background-color{background-color: var(--wp--preset--color--aero) !important;}.has-old-lavender-background-color{background-color: var(--wp--preset--color--old-lavender) !important;}.has-steel-teal-background-color{background-color: var(--wp--preset--color--steel-teal) !important;}.has-raspberry-pink-background-color{background-color: var(--wp--preset--color--raspberry-pink) !important;}.has-medium-turquoise-background-color{background-color: var(--wp--preset--color--medium-turquoise) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-metallic-red-border-color{border-color: var(--wp--preset--color--metallic-red) !important;}.has-maximum-yellow-red-border-color{border-color: var(--wp--preset--color--maximum-yellow-red) !important;}.has-yellow-sun-border-color{border-color: var(--wp--preset--color--yellow-sun) !important;}.has-palm-leaf-border-color{border-color: var(--wp--preset--color--palm-leaf) !important;}.has-aero-border-color{border-color: var(--wp--preset--color--aero) !important;}.has-old-lavender-border-color{border-color: var(--wp--preset--color--old-lavender) !important;}.has-steel-teal-border-color{border-color: var(--wp--preset--color--steel-teal) !important;}.has-raspberry-pink-border-color{border-color: var(--wp--preset--color--raspberry-pink) !important;}.has-medium-turquoise-border-color{border-color: var(--wp--preset--color--medium-turquoise) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='bogo-css' href='https://sint-jorisplein.nl/wp-content/plugins/bogo/includes/css/style.css?ver=3.9.1' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css' href='https://sint-jorisplein.nl/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-scs-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/css/shortcodes.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-popup-css-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/js/aviapopup/magnific-popup.min.css?ver=5.3.1.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='avia-lightbox-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/css/avia-snippet-lightbox.css?ver=5.3.1.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='avia-widget-css-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/css/avia-snippet-widget.css?ver=5.3.1.1' type='text/css' media='screen' />
+<link rel='stylesheet' id='avia-dynamic-css' href='https://sint-jorisplein.nl/wp-content/uploads/dynamic_avia/enfold_child.css?ver=65e9b381d2cdd' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-custom-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold/css/custom.css?ver=5.3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-style-css' href='https://sint-jorisplein.nl/wp-content/themes/enfold-child/style.css?ver=5.3.1.1' type='text/css' media='all' />
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia-compat.js?ver=5.3.1.1" id="avia-compat-js"></script>
+
+<!-- Google tag (gtag.js) snippet toegevoegd door Site Kit -->
+<!-- Google Analytics snippet toegevoegd door Site Kit -->
+<script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=GT-PLTT7RQ5" id="google_gtagjs-js" async></script>
+<script type="text/javascript" id="google_gtagjs-js-after">
+/* <![CDATA[ */
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["sint-jorisplein.nl"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-PLTT7RQ5");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit" } ); }; 
+/* ]]> */
+</script>
+<link rel="https://api.w.org/" href="https://sint-jorisplein.nl/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://sint-jorisplein.nl/xmlrpc.php?rsd" />
+<link rel="alternate" href="https://sint-jorisplein.nl/wp-content/uploads/2017/06/amersfoord_wapen.png" hreflang="nl-NL" />
+<link rel="alternate" href="https://sint-jorisplein.nl/en/wp-content/uploads/2017/06/amersfoord_wapen.png" hreflang="en-US" />
+<meta name="generator" content="Site Kit by Google 1.177.0" /><link rel="profile" href="https://gmpg.org/xfn/11" />
+<link rel="alternate" type="application/rss+xml" title="Sint Jorisplein Amersfoort RSS2 Feed" href="https://sint-jorisplein.nl/feed/" />
+<link rel="pingback" href="https://sint-jorisplein.nl/xmlrpc.php" />
+<!--[if lt IE 9]><script src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/html5shiv.js"></script><![endif]-->
+<link rel="icon" href="https://sint-jorisplein.nl/wp-content/uploads/2024/03/SJP_Favicon-300x300.png" type="image/png">
+<style type="text/css">
+		@font-face {font-family: 'entypo-fontello'; font-weight: normal; font-style: normal; font-display: auto;
+		src: url('https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff2') format('woff2'),
+		url('https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff') format('woff'),
+		url('https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.ttf') format('truetype'),
+		url('https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.svg#entypo-fontello') format('svg'),
+		url('https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.eot'),
+		url('https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.eot?#iefix') format('embedded-opentype');
+		} #top .avia-font-entypo-fontello, body .avia-font-entypo-fontello, html body [data-av_iconfont='entypo-fontello']:before{ font-family: 'entypo-fontello'; }
+		</style>
+
+<!--
+Debugging Info for Theme support: 
+
+Theme: Enfold
+Version: 5.3.1.1
+Installed: enfold
+AviaFramework Version: 5.3
+AviaBuilder Version: 5.3
+aviaElementManager Version: 1.0.1
+- - - - - - - - - - -
+ChildTheme: Enfold Child
+ChildTheme Version: 1.0
+ChildTheme Installed: enfold
+
+- - - - - - - - - - -
+ML:256-PU:133-PLA:20
+WP:6.8.5
+Compress: CSS:disabled - JS:disabled
+Updates: disabled
+PLAu:18
+-->
+</head>
+
+<body data-rsssl=1 id="top" class="error404 wp-theme-enfold wp-child-theme-enfold-child stretched no_sidebar_border rtl_columns av-curtain-numeric cabin lato  nl-NL avia-responsive-images-support" itemscope="itemscope" itemtype="https://schema.org/WebPage" >
+
+	
+	<div id='wrap_all'>
+
+	
+<header id='header' class='all_colors header_color light_bg_color  av_header_top av_logo_left av_main_nav_header av_menu_right av_slim av_header_sticky av_header_shrinking_disabled av_header_stretch av_mobile_menu_tablet av_header_searchicon av_header_unstick_top av_seperator_small_border av_minimal_header av_bottom_nav_disabled '  role="banner" itemscope="itemscope" itemtype="https://schema.org/WPHeader" >
+
+		<div id='header_meta' class='container_wrap container_wrap_meta  av_secondary_right av_extra_header_active'>
+
+			      <div class='container'>
+			      <nav class='sub_menu'  role="navigation" itemscope="itemscope" itemtype="https://schema.org/SiteNavigationElement" ><ul role="menu" class="menu" id="avia2-menu"><li role="menuitem" id="menu-item-2347" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2347"><a href="https://sint-jorisplein.nl/informatie-sint-jorisplein-amersfoort/contact/">Contact</a></li>
+<li role="menuitem" id="menu-item-2348" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2348"><a href="https://sint-jorisplein.nl/informatie-sint-jorisplein-amersfoort/openingstijden/">Openingstijden</a></li>
+<li role="menuitem" id="menu-item-2358" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2358"><a href="https://sint-jorisplein.nl/informatie-sint-jorisplein-amersfoort/bereikbaarheid/">Bereikbaarheid</a></li>
+</ul></nav>			      </div>
+		</div>
+
+		<div  id='header_main' class='container_wrap container_wrap_logo'>
+
+        <div class='container av-logo-container'><div class='inner-container'><span class='logo avia-svg-logo'><a href='https://sint-jorisplein.nl/' class='av-contains-svg'><svg xmlns="http://www.w3.org/2000/svg" id="b" width="1450" height="400" viewBox="0 0 1450 400" preserveAspectRatio="xMinYMid meet">
+  <defs>
+    <style>.c{fill:#202020;stroke-width:0px;}</style>
+  </defs>
+  <path class="c" d="M300.46,246.1c-1.81-5.35-4.17-7.64-7.95-7.64s-5.99,2.36-5.99,6.22c0,8.58,24.25,9.22,24.25,27.01,0,9.77-6.69,16.22-18.11,16.22-8.82,0-15.67-4.8-18.58-15.98l10.71-2.28c1.26,6.85,5.2,9.29,8.43,9.29,3.78,0,6.69-2.52,6.69-6.77,0-10.71-24.25-10.87-24.25-26.77,0-9.77,5.83-15.91,17.09-15.91,9.69,0,15.59,5.74,17.48,13.78l-9.76,2.83Z"></path>
+  <path class="c" d="M320.07,287.12v-56.85h9.92v18.9c3.31-3.15,6.69-5.67,10.79-5.67,6.07,0,9.21,3.07,9.21,11.02v32.6h-9.92v-31.5c0-2.83-.94-4.72-3.62-4.72-2.05,0-4.33,1.97-6.46,3.86v32.36h-9.92Z"></path>
+  <path class="c" d="M368.58,274.21c0,3.31,2.37,5.04,5.83,5.04s5.83-1.73,5.83-5.04v-17c0-3.31-2.37-5.04-5.83-5.04s-5.83,1.73-5.83,5.04v17ZM358.66,259.72c0-11.34,5.83-16.22,15.75-16.22s15.75,4.88,15.75,16.22v11.96c0,11.34-5.83,16.22-15.75,16.22s-15.75-4.88-15.75-16.22v-11.96Z"></path>
+  <path class="c" d="M408.75,277.44c1.97,2.13,3.78,3.07,5.98,3.07,2.68,0,4.89-1.73,4.89-10.24v-9.13c0-8.51-2.21-10.24-4.89-10.24-2.2,0-4.01.95-5.98,3.07v23.46ZM407.95,244.29v5.2h.16c1.73-2.68,6.14-5.99,10.55-5.99,7.72,0,10.87,5.99,10.87,17.01v10.39c0,11.02-3.15,17.01-10.87,17.01-2.68,0-5.2-1.26-9.92-4.72v19.05h-9.93v-57.95h9.13Z"></path>
+  <path class="c" d="M448.12,277.44c1.97,2.13,3.78,3.07,5.98,3.07,2.68,0,4.89-1.73,4.89-10.24v-9.13c0-8.51-2.21-10.24-4.89-10.24-2.2,0-4.01.95-5.98,3.07v23.46ZM447.33,244.29v5.2h.16c1.73-2.68,6.14-5.99,10.55-5.99,7.72,0,10.87,5.99,10.87,17.01v10.39c0,11.02-3.15,17.01-10.87,17.01-2.68,0-5.2-1.26-9.92-4.72v19.05h-9.93v-57.95h9.13Z"></path>
+  <path class="c" d="M488.75,287.12h-9.92v-42.84h9.92v42.84ZM478.83,227.91h9.92v8.98h-9.92v-8.98Z"></path>
+  <path class="c" d="M499.46,287.12v-42.84h9.61v4.88c3.62-3.15,7.01-5.67,11.1-5.67,6.06,0,9.21,3.07,9.21,11.02v32.6h-9.92v-31.5c0-2.83-.95-4.72-3.62-4.72-2.05,0-4.33,1.97-6.46,3.86v32.36h-9.92Z"></path>
+  <path class="c" d="M551.91,251.53c-3.78,0-5.2,2.6-5.2,9.29,0,5.35,1.73,8.03,4.72,8.03,4.25,0,5.67-1.57,5.67-9.06,0-5.51-1.73-8.27-5.2-8.27M547.34,289.01c-1.02,1.02-2.04,1.89-2.04,3.47,0,2.2,3.22,3.15,9.05,3.15,4.73,0,7.48-1.18,7.48-3.39,0-1.42-.63-2.05-3.62-2.28l-10.87-.95ZM571.75,252.16c-.79-.16-2.28-.63-3.07-.63-1.02,0-2.05.55-3.38.95.63,2.84,1.26,4.96,1.26,7.56,0,10.71-4.56,16.85-14.33,16.85-1.42,0-2.6-.08-4.09-.55-.55.79-1.73,1.5-1.73,2.52,0,5.36,24.88-2.91,24.88,12.6,0,7.32-7.56,10.79-19.06,10.79-10.55,0-16.38-2.99-16.38-7.79,0-3.23,3.62-5.2,5.99-6.7-2.36-1.42-4.09-3.31-4.09-6.06,0-3.38,3.54-5.67,5.98-7.16-4.8-3.15-6.46-7.72-6.46-14.88,0-9.21,3.55-16.14,14.65-16.14,4.09,0,8.66,1.89,11.18,4.96,2.51-3.15,4.96-4.96,8.66-4.96v8.66Z"></path>
+  <path class="c" d="M611.91,265.55h10.79l-5.27-22.99h-.16l-5.36,22.99ZM596.4,287.12l14.1-56.85h13.94l13.7,56.85h-10.4l-2.75-11.97h-15.04l-3.07,11.97h-10.47Z"></path>
+  <path class="c" d="M643.89,244.29h9.61v4.88c3.23-2.91,6.46-5.67,10.63-5.67,3.7,0,6.38,2.52,7.56,6.45,3.07-3.38,6.22-6.45,10.55-6.45,5.99,0,9.06,3.62,9.06,11.34v32.29h-9.92v-32.6c0-2.84-1.03-3.62-2.6-3.62-1.89,0-4.96,2.21-6.22,3.86v32.36h-9.92v-32.6c0-2.84-1.1-3.62-2.68-3.62-2.13,0-4.96,2.21-6.14,3.86v32.36h-9.92v-42.84Z"></path>
+  <path class="c" d="M721.53,260.04v-2.36c0-3.78-1.81-6.14-5.83-6.14s-5.83,2.37-5.83,6.14v2.36h11.66ZM709.87,268.07v5.67c0,4.25,2.53,6.14,5.83,6.14,4.17,0,5.83-2.68,5.83-5.99h9.92c-.47,8.82-5.75,14.02-15.75,14.02-9.45,0-15.75-5.83-15.75-15.2v-14.02c0-9.37,6.3-15.19,15.75-15.19s15.75,5.83,15.75,14.57v10h-21.58Z"></path>
+  <path class="c" d="M740.12,287.12v-42.84h9.69v5.67h.16c2.28-4.25,5.28-6.45,10.24-6.45v10.71c-1.66-.47-3.54-1.1-5.27-1.1-3.23,0-4.88,2.44-4.88,4.72v29.29h-9.92Z"></path>
+  <path class="c" d="M785.24,257.36c-1.34-3.93-3.86-5.83-6.85-5.83-2.28,0-4.02,1.66-4.02,3.86,0,6.61,19.37,6.77,19.37,19.53,0,8.5-5.98,12.99-14.25,12.99-5.99,0-11.34-1.5-16.14-12.21l8.9-2.44c.86,4.01,3.31,6.61,7.24,6.61,2.99,0,4.8-1.42,4.8-3.78,0-8.19-19.37-6.22-19.37-20.63,0-8.11,6.54-11.97,13.54-11.97,7.4,0,12.52,4.25,14.96,10.71l-8.19,3.15Z"></path>
+  <path class="c" d="M817.84,238.15h-2.84c-2.36,0-3.38,1.5-3.38,3.62v4.41h5.9v8.03h-5.9v32.91h-9.92v-32.91h-4.49v-8.03h4.49v-4.09c0-9.93,4.18-12.6,11.42-12.6,1.42,0,3.07.24,4.73.47v8.19Z"></path>
+  <path class="c" d="M832.33,274.21c0,3.31,2.36,5.04,5.83,5.04s5.83-1.73,5.83-5.04v-17c0-3.31-2.37-5.04-5.83-5.04s-5.83,1.73-5.83,5.04v17ZM822.41,259.72c0-11.34,5.83-16.22,15.75-16.22s15.75,4.88,15.75,16.22v11.96c0,11.34-5.83,16.22-15.75,16.22s-15.75-4.88-15.75-16.22v-11.96Z"></path>
+  <path class="c" d="M871.71,274.21c0,3.31,2.36,5.04,5.83,5.04s5.83-1.73,5.83-5.04v-17c0-3.31-2.37-5.04-5.83-5.04s-5.83,1.73-5.83,5.04v17ZM861.78,259.72c0-11.34,5.83-16.22,15.75-16.22s15.75,4.88,15.75,16.22v11.96c0,11.34-5.83,16.22-15.75,16.22s-15.75-4.88-15.75-16.22v-11.96Z"></path>
+  <path class="c" d="M901.94,287.12v-42.84h9.69v5.67h.16c2.28-4.25,5.28-6.45,10.24-6.45v10.71c-1.66-.47-3.54-1.1-5.27-1.1-3.23,0-4.88,2.44-4.88,4.72v29.29h-9.92Z"></path>
+  <path class="c" d="M923.91,254.21v-8.03h3.94v-11.65h9.92v11.65h6.38v8.03h-6.38v21.89c0,2.13,1.81,3.15,4.49,3.15.71,0,1.34,0,1.97-.08v8.35c-1.89.32-3.78.39-5.67.39-6.45,0-10.71-2.36-10.71-8.51v-25.2h-3.94Z"></path>
+  <path class="c" d="M304.14,140.6c-.63-7.78-4.77-10.04-8.28-10.04-5.02,0-7.78,3.26-7.78,8.91,0,15.43,31.61,22.83,31.61,47.42,0,14.93-10.03,23.21-24.59,23.21s-22.71-11.54-23.33-25.09l14.8-2.13c.63,9.16,4.27,13.67,9.28,13.67,5.39,0,9.03-2.89,9.03-8.28,0-17.94-31.61-22.71-31.61-48.67,0-14.43,8.78-22.58,24.09-22.58,12.67,0,20.2,9.16,21.58,21.95l-14.8,1.63Z"></path>
+  <rect class="c" x="327.81" y="118.27" width="15.55" height="90.57"></rect>
+  <polygon class="c" points="353.83 208.84 353.83 118.27 368.26 118.27 387.2 170.08 387.45 170.08 387.45 118.27 401.5 118.27 401.5 208.84 387.96 208.84 368.14 152.26 367.88 152.26 367.88 208.84 353.83 208.84"></polygon>
+  <polygon class="c" points="423.44 131.82 408.38 131.82 408.38 118.27 454.05 118.27 454.05 131.82 438.99 131.82 438.99 208.84 423.44 208.84 423.44 131.82"></polygon>
+  <path class="c" d="M475.94,196.55h3.26c6.02,0,8.15-2.51,8.15-7.53v-70.75h15.55v72.51c0,11.54-4.64,19.32-21.83,19.32h-5.14v-13.55Z"></path>
+  <path class="c" d="M527.72,186.51c0,6.77,2.01,10.03,8.28,10.03s8.28-3.26,8.28-10.03v-45.91c0-6.77-2.01-10.04-8.28-10.04s-8.28,3.26-8.28,10.04v45.91ZM512.16,140.22c0-12.8,7.53-23.21,23.83-23.21s23.84,10.41,23.84,23.21v46.67c0,12.8-7.53,23.21-23.84,23.21s-23.83-10.41-23.83-23.21v-46.67Z"></path>
+  <path class="c" d="M584.51,158.91h5.52c8.4,0,11.54-3.14,11.54-13.92s-3.14-13.93-11.54-13.93h-5.52v27.85ZM584.51,208.84h-15.55v-90.57h21.83c17.44,0,26.35,7.4,26.35,26.72,0,14.55-5.64,20.45-10.91,22.83l13.17,41.02h-15.81l-11.04-37.51c-2.01.25-5.27.38-8.03.38v37.13Z"></path>
+  <rect class="c" x="628.01" y="118.27" width="15.56" height="90.57"></rect>
+  <path class="c" d="M683.17,140.6c-.63-7.78-4.77-10.04-8.28-10.04-5.02,0-7.78,3.26-7.78,8.91,0,15.43,31.61,22.83,31.61,47.42,0,14.93-10.04,23.21-24.59,23.21s-22.7-11.54-23.33-25.09l14.8-2.13c.63,9.16,4.27,13.67,9.28,13.67,5.4,0,9.03-2.89,9.03-8.28,0-17.94-31.61-22.71-31.61-48.67,0-14.43,8.78-22.58,24.09-22.58,12.67,0,20.2,9.16,21.58,21.95l-14.8,1.63Z"></path>
+  <path class="c" d="M721.18,158.91h6.02c10.16,0,13.3-3.14,13.3-13.92s-3.14-13.93-13.3-13.93h-6.02v27.85ZM705.62,208.84v-90.57h22.33c19.19,0,28.1,7.4,28.1,26.72s-8.91,26.72-28.1,26.72h-6.77v37.13h-15.56Z"></path>
+  <polygon class="c" points="763.49 208.84 763.49 118.27 779.05 118.27 779.05 195.29 803.51 195.29 803.51 208.84 763.49 208.84"></polygon>
+  <polygon class="c" points="810.89 208.84 810.89 118.27 852.54 118.27 852.54 131.82 826.44 131.82 826.44 155.15 846.52 155.15 846.52 168.7 826.44 168.7 826.44 195.29 854.29 195.29 854.29 208.84 810.89 208.84"></polygon>
+  <rect class="c" x="862.91" y="118.27" width="15.56" height="90.57"></rect>
+  <polygon class="c" points="888.81 208.84 888.81 118.27 903.24 118.27 922.18 170.08 922.43 170.08 922.43 118.27 936.48 118.27 936.48 208.84 922.93 208.84 903.11 152.26 902.86 152.26 902.86 208.84 888.81 208.84"></polygon>
+  <path class="c" d="M213.36,91.32v118.26h-.03v12.95c0,.27,0,.54.03.81-.36,49.41-40.68,89.49-90.19,89.49-23.34,0-45.47-8.89-62.33-25.03-16.76-16.05-26.61-37.61-27.73-60.72-.03-2.09-.06-20.1-.09-36.81h44.09v32.45c0,26.54,22.11,48.96,48.28,48.96s48.28-22.43,48.28-49v-90.8H33.01v-40.57h180.35M226.32,78.36H20.06v66.47h140.66v77.84h0c0,18.91-15.8,36.04-35.32,36.04s-35.32-17.13-35.32-36v-45.4H20.06s.06,48.59.11,50.2c2.55,54.69,47.69,98.26,103,98.26s103.14-46.16,103.14-103.11c0-.07-.03-.1-.03-.14h.03V78.36h0Z"></path>
+</svg></a></span><nav class='main_menu' data-selectname='Selecteer een pagina'  role="navigation" itemscope="itemscope" itemtype="https://schema.org/SiteNavigationElement" ><div class="avia-menu av-main-nav-wrap"><ul role="menu" class="menu av-main-nav" id="avia-menu"><li role="menuitem" id="menu-item-335" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-top-level menu-item-top-level-1"><a href="https://sint-jorisplein.nl/winkels/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Winkels</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-1029" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Dames- &amp; Herenmode</span></a>
+	<ul class="sub-menu">
+		<li role="menuitem" id="menu-item-2533" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/ca-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">C&#038;A Amersfoort Dames &#038; Heren</span></a></li>
+		<li role="menuitem" id="menu-item-1707" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/hm-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">H&amp;M Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-1705" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/jed-mode-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Jed Mode Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-6532" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/juicy/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Juicy</span></a></li>
+		<li role="menuitem" id="menu-item-6514" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/mango-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Mango Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-4996" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/open32-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Open32</span></a></li>
+		<li role="menuitem" id="menu-item-1706" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/sissyboy-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Sissy-Boy Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-1701" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/the-sting-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">The Sting Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-1700" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/van-uffelen-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">van Uffelen Amersfoort</span></a></li>
+	</ul>
+</li>
+	<li role="menuitem" id="menu-item-773" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="https://sint-jorisplein.nl/winkels/kindermode-op-het-sint-jorisplein/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Kindermode</span></a>
+	<ul class="sub-menu">
+		<li role="menuitem" id="menu-item-1635" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/kindermode-op-het-sint-jorisplein/ca-amersfoort-2/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">C&amp;A Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-1639" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/hm-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">H&amp;M Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-1638" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/sissyboy-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Sissy-Boy Amersfoort</span></a></li>
+	</ul>
+</li>
+	<li role="menuitem" id="menu-item-1373" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="https://sint-jorisplein.nl/winkels/beauty-lifestyle-op-sint-jorisplein-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Beauty, Lifestyle &amp; Wonen</span></a>
+	<ul class="sub-menu">
+		<li role="menuitem" id="menu-item-1741" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/beauty-lifestyle-op-sint-jorisplein-amersfoort/vanharen-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">vanHaren</span></a></li>
+		<li role="menuitem" id="menu-item-6118" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/beauty-lifestyle-op-sint-jorisplein-amersfoort/intertoys/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Intertoys Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-6220" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/beauty-lifestyle-op-sint-jorisplein-amersfoort/parfumbar-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">ParfumBar Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-1737" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/beauty-lifestyle-op-sint-jorisplein-amersfoort/siebel-juweliers-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Siebel Juweliers Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-1744" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/dames-en-herenmode-op-sint-jorisplein-amersfoort/sissyboy-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Sissy-Boy Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-6352" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/beauty-lifestyle-op-sint-jorisplein-amersfoort/vits-en-mins-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Vits en Mins Amersfoort</span></a></li>
+	</ul>
+</li>
+	<li role="menuitem" id="menu-item-1398" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="https://sint-jorisplein.nl/winkels/ontspanning-eten-drinken-op-het-sint-jorisplein-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Eten &amp; Drinken</span></a>
+	<ul class="sub-menu">
+		<li role="menuitem" id="menu-item-3357" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/ontspanning-eten-drinken-op-het-sint-jorisplein-amersfoort/cribs-brasserie-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Cribs Brasserie Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-5943" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/ontspanning-eten-drinken-op-het-sint-jorisplein-amersfoort/coco-sebas/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Coco &#038; Sebas</span></a></li>
+		<li role="menuitem" id="menu-item-3383" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/ontspanning-eten-drinken-op-het-sint-jorisplein-amersfoort/johnnys-burger-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Johnny’s Burger Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-1742" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/ontspanning-eten-drinken-op-het-sint-jorisplein-amersfoort/little-italy-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Little Italy Amersfoort</span></a></li>
+		<li role="menuitem" id="menu-item-5416" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/winkels/ontspanning-eten-drinken-op-het-sint-jorisplein-amersfoort/wok-to-go-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Wok to Go Amersfoort</span></a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li role="menuitem" id="menu-item-978" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-top-level menu-item-top-level-2"><a href="https://sint-jorisplein.nl/sint-jorisplein-startpunt-van-een-dagje-winkel-in-amersfoort/nieuws-events-sint-jorisplein-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Nieuws &#038; events</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a></li>
+<li role="menuitem" id="menu-item-349" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-top-level menu-item-top-level-3"><a href="https://sint-jorisplein.nl/informatie-sint-jorisplein-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Informatie</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-1425" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/informatie-sint-jorisplein-amersfoort/contact/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Contact</span></a></li>
+	<li role="menuitem" id="menu-item-1005" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/informatie-sint-jorisplein-amersfoort/openingstijden/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Openingstijden</span></a></li>
+	<li role="menuitem" id="menu-item-2357" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/informatie-sint-jorisplein-amersfoort/bereikbaarheid/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Bereikbaarheid</span></a></li>
+</ul>
+</li>
+<li role="menuitem" id="menu-item-210" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-top-level menu-item-top-level-4"><a href="https://sint-jorisplein.nl/sint-jorisplein-startpunt-van-een-dagje-winkel-in-amersfoort/wat-te-doen-in-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Amersfoort</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-774" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://sint-jorisplein.nl/sint-jorisplein-startpunt-van-een-dagje-winkel-in-amersfoort/wat-te-doen-in-amersfoort/winkel-wandelroute-amersfoort/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Winkel wandelroute Amersfoort</span></a></li>
+</ul>
+</li>
+<li id="menu-item-search" class="noMobile menu-item menu-item-search-dropdown menu-item-avia-special" role="menuitem"><a aria-label="Zoek" href="?s=" rel="nofollow" data-avia-search-tooltip="
+
+&lt;form role=&quot;search&quot; action=&quot;https://sint-jorisplein.nl/&quot; id=&quot;searchform&quot; method=&quot;get&quot; class=&quot;&quot;&gt;
+	&lt;div&gt;
+		&lt;input type=&quot;submit&quot; value=&quot;&quot; id=&quot;searchsubmit&quot; class=&quot;button avia-font-entypo-fontello&quot; /&gt;
+		&lt;input type=&quot;text&quot; id=&quot;s&quot; name=&quot;s&quot; value=&quot;&quot; placeholder=&#039;Zoek&#039; /&gt;
+			&lt;/div&gt;
+&lt;/form&gt;
+" aria-hidden='false' data-av_icon='' data-av_iconfont='entypo-fontello'><span class="avia_hidden_link_text">Zoek</span></a></li><li class="av-burger-menu-main menu-item-avia-special ">
+	        			<a href="#" aria-label="Menu" aria-hidden="false">
+							<span class="av-hamburger av-hamburger--spin av-js-hamburger">
+								<span class="av-hamburger-box">
+						          <span class="av-hamburger-inner"></span>
+						          <strong>Menu</strong>
+								</span>
+							</span>
+							<span class="avia_hidden_link_text">Menu</span>
+						</a>
+	        		   </li></ul></div></nav></div> </div> 
+		<!-- end container_wrap-->
+		</div>
+		<div class='header_bg'></div>
+
+<!-- end header -->
+</header>
+
+	<div id='main' class='all_colors' data-scroll-offset='88'>
+
+	
+
+		<div class='container_wrap container_wrap_first main_color fullsize'>
+
+			
+			<div class='container'>
+
+				<main class='template-page content av-content-full alpha units'  role="main" itemprop="mainContentOfPage" >
+
+
+                    <div class="entry entry-content-wrapper clearfix" id='search-fail'>
+                    
+<p class='entry-content'><strong>Niets gevonden</strong><br/>
+
+Sorry, de post waarnaar u opzoek bent is niet beschikbaar. Misschien wilt u gebruik maken van de zoekfunctie?</p>
+
+
+<form action="https://sint-jorisplein.nl/" id="searchform" method="get" class="">
+	<div>
+		<input type="submit" value="" id="searchsubmit" class="button avia-font-entypo-fontello" />
+		<input type="text" id="s" name="s" value="" placeholder='Zoek' />
+			</div>
+</form>
+
+
+
+<div class='hr_invisible'></div>
+
+<section class="404_recommendation">
+    <p><strong>Voor de beste zoekresultaten, houd het volgende in gedachte:</strong></p>
+    <ul class='borderlist-not'>
+        <li>Dubbel-check altijd uw spelling. </li>
+        <li>Probeer soortgelijke zoekwoorden, bijvoorbeeld: tablet in plaats van laptop.</li>
+        <li>Probeer meer dan een zoekwoord te gebruiken.</li>
+    </ul>
+
+    <div class='hr_invisible'></div>
+
+    </section>
+                    </div>
+
+				<!--end content-->
+				</main>
+
+				
+			</div><!--end container-->
+
+		</div><!-- close default .container_wrap element -->
+
+
+
+
+				<div class='container_wrap footer_color' id='footer'>
+
+					<div class='container'>
+
+						<div class='flex_column av_one_third  first el_before_av_one_third'><section id="linkcat-2" class="widget clearfix widget_links"><h3 class="widgettitle">Interessante links</h3>
+	<ul class='xoxo blogroll'>
+<li><a href="http://Kusuitamersfoort.nl">Kus uit Amersfoort</a></li>
+<li><a href="http://vvvamersfoort.nl" title="Website van de VVV in Amersfoort">VVV Amersfoort</a></li>
+<li><a href="http://www.weer.nl/" title="Weersverwachting">Weersverwachting</a></li>
+
+	</ul>
+<span class="seperator extralight-border"></span></section>
+</div><div class='flex_column av_one_third  el_after_av_one_third el_before_av_one_third '><section id="avia_fb_likebox-2" class="widget clearfix avia-widget-container avia_fb_likebox avia_no_block_preview"><h3 class="widgettitle">Like ons op Facebook</h3><div class='av_facebook_widget_wrap ' ><div class="fb-page" data-width="500" data-href="https://www.facebook.com/sintjorisplein/" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true" data-show-posts="false"><div class="fb-xfbml-parse-ignore"></div></div></div><span class="seperator extralight-border"></span></section></div><div class='flex_column av_one_third  el_after_av_one_third el_before_av_one_third '><section id="wysiwyg_widgets_widget-2" class="widget clearfix widget_wysiwyg_widgets_widget"><!-- Widget Content Blocks - https://wordpress.org/plugins/wysiwyg-widgets/ --><h3 class="widgettitle">Openingstijden</h3><table width="323">
+<tbody>
+<tr style="font-style: inherit; font-weight: inherit;">
+<td style="font-style: inherit; font-weight: inherit;" width="143">Maandag</td>
+<td style="font-style: inherit; font-weight: inherit;" width="180">12.00 – 18.00 uur</td>
+</tr>
+<tr style="font-style: inherit; font-weight: inherit;">
+<td style="font-style: inherit; font-weight: inherit;">Dinsdag</td>
+<td style="font-style: inherit; font-weight: inherit;">09.30 – 18.00 uur</td>
+</tr>
+<tr style="font-style: inherit; font-weight: inherit;">
+<td style="font-style: inherit; font-weight: inherit;">Woensdag</td>
+<td style="font-style: inherit; font-weight: inherit;">09.30 – 18.00 uur</td>
+</tr>
+<tr style="font-style: inherit; font-weight: inherit;">
+<td style="font-style: inherit; font-weight: inherit;">Donderdag</td>
+<td style="font-style: inherit; font-weight: inherit;">09.30 – 21.00 uur</td>
+</tr>
+<tr style="font-style: inherit; font-weight: inherit;">
+<td style="font-style: inherit; font-weight: inherit;">Vrijdag</td>
+<td style="font-style: inherit; font-weight: inherit;">09.30 – 18.00 uur</td>
+</tr>
+<tr style="font-style: inherit; font-weight: inherit;">
+<td style="font-style: inherit; font-weight: inherit;">Zaterdag</td>
+<td style="font-style: inherit; font-weight: inherit;">09.30 – 17.30 uur</td>
+</tr>
+<tr style="font-style: inherit; font-weight: inherit;">
+<td style="font-style: inherit; font-weight: inherit;">Zondag</td>
+<td style="font-style: inherit; font-weight: inherit;">12.00 – 17.00 uur</td>
+</tr>
+</tbody>
+</table>
+<p><span style="color: #0000ff;"><a style="color: #0000ff;" href="https://sint-jorisplein.nl/service/openingstijden/">Klik hier</a></span> voor de specifieke openingstijden per winkel en rondom feestdagen.</p>
+<span class="seperator extralight-border"></span></section><section id="avia_mailchimp_widget-2" class="widget clearfix avia-widget-container avia_mailchimp_widget avia_no_block_preview"><div class='av-mailchimp-widget av-mailchimp-widget-style-'></div><span class="seperator extralight-border"></span></section></div>
+					</div>
+
+				<!-- ####### END FOOTER CONTAINER ####### -->
+				</div>
+
+	
+
+	
+				<footer class='container_wrap socket_color' id='socket'  role="contentinfo" itemscope="itemscope" itemtype="https://schema.org/WPFooter" >
+                    <div class='container'>
+
+                        <span class='copyright'>© Copyright - Sint Jorisplein Amersfoort </span>
+
+                        
+                    </div>
+
+	            <!-- ####### END SOCKET CONTAINER ####### -->
+				</footer>
+
+
+					<!-- end main -->
+		</div>
+
+		<!-- end wrap_all --></div>
+
+<a href='#top' title='Scroll naar bovenzijde' id='scroll-top-link' aria-hidden='true' data-av_icon='' data-av_iconfont='entypo-fontello'><span class="avia_hidden_link_text">Scroll naar bovenzijde</span></a>
+
+<div id="fb-root"></div>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/enfold-child\/*","\/wp-content\/themes\/enfold\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+ <script type='text/javascript'>
+ /* <![CDATA[ */  
+var avia_framework_globals = avia_framework_globals || {};
+    avia_framework_globals.frameworkUrl = 'https://sint-jorisplein.nl/wp-content/themes/enfold/framework/';
+    avia_framework_globals.installedAt = 'https://sint-jorisplein.nl/wp-content/themes/enfold/';
+    avia_framework_globals.ajaxurl = 'https://sint-jorisplein.nl/wp-admin/admin-ajax.php';
+/* ]]> */ 
+</script>
+ 
+ <!-- Instagram Feed JS -->
+<script type="text/javascript">
+var sbiajaxurl = "https://sint-jorisplein.nl/wp-admin/admin-ajax.php";
+</script>
+
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/nl_NL/sdk.js#xfbml=1&version=v2.7";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, "script", "facebook-jssdk"));</script><script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/waypoints/waypoints.min.js?ver=5.3.1.1" id="avia-waypoints-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia.js?ver=5.3.1.1" id="avia-default-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/shortcodes.js?ver=5.3.1.1" id="avia-shortcodes-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/audio-player/audio-player.js?ver=5.3.1.1" id="avia-module-audioplayer-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/chart/chart-js.min.js?ver=5.3.1.1" id="avia-module-chart-js-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/chart/chart.js?ver=5.3.1.1" id="avia-module-chart-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/contact/contact.js?ver=5.3.1.1" id="avia-module-contact-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow/slideshow.js?ver=5.3.1.1" id="avia-module-slideshow-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/countdown/countdown.js?ver=5.3.1.1" id="avia-module-countdown-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/gallery/gallery.js?ver=5.3.1.1" id="avia-module-gallery-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/gallery_horizontal/gallery_horizontal.js?ver=5.3.1.1" id="avia-module-gallery-hor-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/headline_rotator/headline_rotator.js?ver=5.3.1.1" id="avia-module-rotator-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/icon_circles/icon_circles.js?ver=5.3.1.1" id="avia-module-icon-circles-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/icongrid/icongrid.js?ver=5.3.1.1" id="avia-module-icongrid-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/iconlist/iconlist.js?ver=5.3.1.1" id="avia-module-iconlist-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/image_hotspots/image_hotspots.js?ver=5.3.1.1" id="avia-module-hotspot-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/magazine/magazine.js?ver=5.3.1.1" id="avia-module-magazine-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/portfolio/isotope.min.js?ver=5.3.1.1" id="avia-module-isotope-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/masonry_entries/masonry_entries.js?ver=5.3.1.1" id="avia-module-masonry-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/menu/menu.js?ver=5.3.1.1" id="avia-module-menu-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/notification/notification.js?ver=5.3.1.1" id="avia-module-notification-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/numbers/numbers.js?ver=5.3.1.1" id="avia-module-numbers-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/portfolio/portfolio.js?ver=5.3.1.1" id="avia-module-portfolio-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/progressbar/progressbar.js?ver=5.3.1.1" id="avia-module-progress-bar-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow/slideshow-video.js?ver=5.3.1.1" id="avia-module-slideshow-video-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_accordion/slideshow_accordion.js?ver=5.3.1.1" id="avia-module-slideshow-accordion-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_fullscreen/slideshow_fullscreen.js?ver=5.3.1.1" id="avia-module-slideshow-fullscreen-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_layerslider/slideshow_layerslider.js?ver=5.3.1.1" id="avia-module-slideshow-ls-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/tab_section/tab_section.js?ver=5.3.1.1" id="avia-module-tabsection-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/tabs/tabs.js?ver=5.3.1.1" id="avia-module-tabs-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/testimonials/testimonials.js?ver=5.3.1.1" id="avia-module-testimonials-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/timeline/timeline.js?ver=5.3.1.1" id="avia-module-timeline-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/toggles/toggles.js?ver=5.3.1.1" id="avia-module-toggles-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/video/video.js?ver=5.3.1.1" id="avia-module-video-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5" id="swv-js"></script>
+<script type="text/javascript" id="contact-form-7-js-translations">
+/* <![CDATA[ */
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "contact-form-7", {"translation-revision-date":"2025-11-30 09:13:36+0000","generator":"GlotPress\/4.0.3","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"nl"},"This contact form is placed in the wrong place.":["Dit contactformulier staat op de verkeerde plek."],"Error:":["Fout:"]}},"comment":{"reference":"includes\/js\/index.js"}} );
+/* ]]> */
+</script>
+<script type="text/javascript" id="contact-form-7-js-before">
+/* <![CDATA[ */
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/sint-jorisplein.nl\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5" id="contact-form-7-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia-snippet-hamburger-menu.js?ver=5.3.1.1" id="avia-hamburger-menu-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia-snippet-parallax.js?ver=5.3.1.1" id="avia-parallax-support-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/aviapopup/jquery.magnific-popup.min.js?ver=5.3.1.1" id="avia-popup-js-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia-snippet-lightbox.js?ver=5.3.1.1" id="avia-lightbox-activation-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia-snippet-megamenu.js?ver=5.3.1.1" id="avia-megamenu-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia-snippet-sticky-header.js?ver=5.3.1.1" id="avia-sticky-header-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia-snippet-footer-effects.js?ver=5.3.1.1" id="avia-footer-effects-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/js/avia-snippet-widget.js?ver=5.3.1.1" id="avia-widget-js-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/themes/enfold/config-gutenberg/js/avia_blocks_front.js?ver=5.3.1.1" id="avia_blocks_front_script-js"></script>
+<script type="text/javascript" src="https://sint-jorisplein.nl/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-contact-form-7-83c32a029ed2cf5b6a82.js" id="googlesitekit-events-provider-contact-form-7-js" defer></script>
+
+<script type='text/javascript'>
+
+	(function($) {
+
+			/*	check if google analytics tracking is disabled by user setting via cookie - or user must opt in.	*/
+
+			var analytics_code = "\n<!-- Global site tag (gtag.js) - Google Analytics -->\n<script id='google_analytics_script' class='google_analytics_scripts' async src='https:\/\/www.googletagmanager.com\/gtag\/js?id=UA-39974765-1'><\/script>\n<script class='google_analytics_scripts' type='text\/javascript'>\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'UA-39974765-1', { 'anonymize_ip': true });\n<\/script>\n".replace(/\"/g, '"' );
+			var html = document.getElementsByTagName('html')[0];
+
+			$('html').on( 'avia-cookie-settings-changed', function(e)
+			{
+					var cookie_check = html.className.indexOf('av-cookies-needs-opt-in') >= 0 || html.className.indexOf('av-cookies-can-opt-out') >= 0;
+					var allow_continue = true;
+					var silent_accept_cookie = html.className.indexOf('av-cookies-user-silent-accept') >= 0;
+					var script_loaded = $( 'script.google_analytics_scripts' );
+
+					if( cookie_check && ! silent_accept_cookie )
+					{
+						if( ! document.cookie.match(/aviaCookieConsent/) || html.className.indexOf('av-cookies-session-refused') >= 0 )
+						{
+							allow_continue = false;
+						}
+						else
+						{
+							if( ! document.cookie.match(/aviaPrivacyRefuseCookiesHideBar/) )
+							{
+								allow_continue = false;
+							}
+							else if( ! document.cookie.match(/aviaPrivacyEssentialCookiesEnabled/) )
+							{
+								allow_continue = false;
+							}
+							else if( document.cookie.match(/aviaPrivacyGoogleTrackingDisabled/) )
+							{
+								allow_continue = false;
+							}
+						}
+					}
+
+					if( ! allow_continue )
+					{
+//						window['ga-disable-UA-39974765-1'] = true;
+						if( script_loaded.length > 0 )
+						{
+							script_loaded.remove();
+						}
+					}
+					else
+					{
+						if( script_loaded.length == 0 )
+						{
+							$('head').append( analytics_code );
+						}
+					}
+			});
+
+			$('html').trigger( 'avia-cookie-settings-changed' );
+
+	})( jQuery );
+
+</script></body>
+</html>
